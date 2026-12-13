@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Maze — a night garden, a brass key, a way out</title>
+<meta name="description" content="Lantern Maze is an original maze game: explore three depths of night garden by lantern light, find the brass key, gather fireflies, dodge the wisps, and reach the green door. Timed, counted, and mapped as you go.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Lantern Maze game canvas"></canvas>
+  <p class="hint">
+    <strong>How to play:</strong> WASD or arrow keys walk, mouse click pathfinds to a corridor,
+    Shift hurries (and burns lantern oil). Find the brass key, open the gate, gather fireflies
+    from the dead ends, avoid the wisps, and reach the green <strong>EXIT</strong> door.
+    Your map fills in as you explore; every depth is timed and counted.
+  </p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
